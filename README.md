@@ -1,6 +1,16 @@
 <h1 align="center">Hi 👋, I'm Ayan Abdul</h1>
 <h3 align="center">Aspiring AI/ML Engineer 🤖, from India</h3>
 
+- 🔭 I’m currently working on **AI/ML and Computer Vision projects.**
+
+- 🌱 I’m currently learning **Machine Learning, Deep Learning, Computer Vision and Generative AI.**
+
+- 👯 I’m looking to collaborate on **Machine Learning, Deep Learning and Open-Source AI projects.**
+
+- 🤝 I’m looking for help with **Improving my skills in AI/ML, Deep Learning and real-world model deployment.**
+
+- 📄 Know about my experiences [https://www.linkedin.com/in/ayan-abdul-46b0b6389/](https://www.linkedin.com/in/ayan-abdul-46b0b6389/)
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
