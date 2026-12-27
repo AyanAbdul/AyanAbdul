@@ -1,4 +1,4 @@
-# 💫 About Me:
+# AYAN ABDUL KHADER
 <br><br>I'm an Information Science Engineering student passionate about Artificial Intelligence and Machine Learning. I enjoy building practical projects, exploring emerging technologies, and solving real-world problems through code.<br><br>- 🤖 Interested in AI, Machine Learning & Computer Vision.<br>- 💻 Working with Python, OpenCV, YOLO and PostgreSQL.<br>- 🚀 Always eager to learn, experiment and build something new.<br>- 🤝 Open to collaboration, internships and learning opportunities.<br><br>**"Learning today, building the intelligent future tomorrow."**
 
 
